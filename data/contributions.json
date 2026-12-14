@@ -1,44 +1,9 @@
 {
  "user": "f4hmii",
  "source": "graphql",
- "generated_at": "2026-12-12T18:22:25Z",
- "total": 155,
+ "generated_at": "2026-12-14T19:27:01Z",
+ "total": 145,
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 2,
-   "level": 2
-  },
-  {
-   "date": "2025-12-11",
-   "count": 3,
-   "level": 2
-  },
-  {
-   "date": "2025-12-12",
-   "count": 5,
-   "level": 4
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -1856,6 +1821,16 @@
   },
   {
    "date": "2026-12-12",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-14",
    "count": 0,
    "level": 0
   }
