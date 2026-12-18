@@ -21,7 +21,7 @@
   {
    "name": "TA_gestureEats",
    "description": "",
-   "language": "JavaScript",
+   "language": "TypeScript",
    "stars": 0,
    "forks": 0,
    "pushed_at": "2026-12-17T09:23:42Z",
